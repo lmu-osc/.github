@@ -1,15 +1,15 @@
-
-Welcome to the GitHub organization of the LMU Open Science Center! 
+Welcome to the GitHub organization of the LMU Open Science Center!
 We are a researcher-led initiative promoting open and reproducible research practices at the university LMU Munich and beyond.
 <br>
->[!NOTE]
-> We are currently preparing a website that will nicely display all our tutorials on offer.
+
+> Explore our [website](https://www.osc.lmu.de/) to learn more about us and browse resources, tutorials, and courses in our [training section](https://www.osc.lmu.de/training/).
 
 <!---tutorials section --->
 
 ### 📚 Our Projects
 
 ---
+
 Below are the links to our completed and self-paced tutorials focused on reproducible research, data simulation, and collaborative workflows in R and more.
 
 #### Reproducible Workflow in R
@@ -37,17 +37,17 @@ Below are the links to our completed and self-paced tutorials focused on reprodu
 #### Extras
 
 - [Introduction to Julia](https://lmu-osc.github.io/introduction-to-Julia/)
-  
+
 ### 🤝 Contributing
 
 ---
 
 You are invited to contribute pull requests and open GitHub issues on any of our computing skill tutorials. Contributors will be acknowledged and listed publicly!
 For questions or collaboration, feel free to reach out to [✉️Malika Ihle.](mailto:malika.ihle@lmu.de)
-
-
+Join discussions, share feedback, and open issues or pull requests in our repositories. If you are new to GitHub or open science practices, our [training resources](https://www.osc.lmu.de/training/) can help you get started.
 
 <!---Website links--->
+
 ### Learn More
 
 ---
@@ -60,12 +60,12 @@ https://www.osc.lmu.de/
 
 ---
 
-🎓 **GitHub Education for Students & Educators** 
+🎓 **GitHub Education for Students & Educators**
 
-  If you are a student, teacher, professor, or otherwise associated with a school or university, then you are likely eligible for GitHub Education. You may be eligible for GitHub Education benefits, including free access to:
+If you are a student, teacher, professor, or otherwise associated with a school or university, then you are likely eligible for GitHub Education. You may be eligible for GitHub Education benefits, including free access to:
 
-  - **GitHub Copilot** – an AI assistant for coding in RStudio, VS Code, etc.
+- **GitHub Copilot** – an AI assistant for coding in RStudio, VS Code, etc.
 
-  - **GitHub Pro** – includes unlimited collaborators, advanced CI/CD, and more.
+- **GitHub Pro** – includes unlimited collaborators, advanced CI/CD, and more.
 
-  More details can be found at the [GitHub Education](https://github.com/education) site.
+More details can be found at the [GitHub Education](https://github.com/education) site.
